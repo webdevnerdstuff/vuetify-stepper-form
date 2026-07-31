@@ -37,6 +37,7 @@
 import { Field } from 'vee-validate';
 import type { VSFSwitchProps } from './index';
 import type { FieldLabelProps } from '../../shared/FieldLabel.vue';
+import type { Settings, ValidateAction, ValidateFieldResult } from '@/plugin/types';
 import type { VSwitch } from 'vuetify/components';
 import { useBindingSettings } from '../../../composables/bindings';
 import { useOnActions } from '../../../composables/validation';

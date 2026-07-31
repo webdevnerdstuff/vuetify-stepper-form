@@ -30,6 +30,7 @@
 <script lang="ts" setup>
 import { useField } from 'vee-validate';
 import type {VSFCustomProps} from './index';
+import type { Settings, ValidateAction } from '@/plugin/types';
 import { useBindingSettings } from '../../../composables/bindings';
 import { useOnActions } from '../../../composables/validation';
 import FieldLabel from '../../shared/FieldLabel.vue';

@@ -1,3 +1,6 @@
+import type { Settings } from '@/plugin/types';
+
+
 const excludedSettings: string[] = [
 	'columns',
 	'options',

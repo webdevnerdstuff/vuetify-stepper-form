@@ -63,6 +63,7 @@ import type {
 	Field,
 	Page,
 	ResponsiveColumns,
+	Settings,
 } from '../../types/index';
 import { useColumnClasses } from '../../composables/classes';
 import {useGetFirstAndLastEditableFalse} from '../../composables/helpers';

@@ -26,6 +26,7 @@
 import { useField } from 'vee-validate';
 import type { CommonFieldProps } from './index';
 import type { FieldLabelProps } from '../../shared/FieldLabel.vue';
+import type { Settings, ValidateAction } from '@/plugin/types';
 import { useBindingSettings } from '../../../composables/bindings';
 import { useOnActions } from '../../../composables/validation';
 import FieldLabel from '../../shared/FieldLabel.vue';

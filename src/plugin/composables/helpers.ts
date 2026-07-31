@@ -1,4 +1,5 @@
 import type {
+	Settings,
 	UseBuildSettings,
 	UseColumnErrorCheck,
 	UseDeepMerge,
