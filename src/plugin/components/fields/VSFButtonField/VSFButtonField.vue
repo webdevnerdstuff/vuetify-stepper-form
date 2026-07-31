@@ -91,6 +91,7 @@ import { useField } from 'vee-validate';
 import { VMessages } from 'vuetify/components';
 import type { Option, VSFButtonFieldProps } from './index';
 import type { FieldLabelProps } from '../../shared/FieldLabel.vue';
+import type { Settings, ValidateAction } from '@/plugin/types';
 import type { VBtn } from 'vuetify/components';
 import { useBindingSettings } from '../../../composables/bindings';
 import { useOnActions } from '../../../composables/validation';

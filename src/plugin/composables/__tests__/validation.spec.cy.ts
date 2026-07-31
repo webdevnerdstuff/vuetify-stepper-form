@@ -3,6 +3,8 @@ import {
 } from '../validation';
 import type {
 	Field,
+	Settings,
+	ValidateAction,
 } from '../../types';
 import type { SinonStub } from 'cypress/types/sinon';
 

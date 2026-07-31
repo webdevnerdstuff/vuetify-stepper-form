@@ -172,6 +172,8 @@ import type {
 	Page,
 	PluginOptions,
 	Props,
+	Settings,
+	ValidateResult,
 } from '@/plugin/types';
 import type { PrivateFormContext } from 'vee-validate';
 import PageContainer from './components/shared/PageContainer.vue';

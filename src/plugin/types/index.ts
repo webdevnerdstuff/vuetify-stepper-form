@@ -32,24 +32,22 @@ export type SelectItemKey<T = Record<string, any>> =
 	| readonly (string | number)[]
 	| ((item: T, fallback?: any) => any);
 
-
-// -------------------------------------------------- Globals //
-declare global {
-	interface KeyStringAny<T = any> {
-		[key: string]: T;
-	}
-
-	type ValidateAction =
-		'blur' |
-		'change' |
-		'click' |
-		'input' |
-		'page' |
-		'submit';
-	type ValidateFieldResult = FieldValidator<GenericObject>;
-	type ValidateResult = FormValidationResult<GenericObject, GenericObject>;
-	type FieldValidateResult = () => Promise<Partial<FieldValidator<GenericObject>>>;
+export interface KeyStringAny<T = any> {
+	[key: string]: T;
 }
+
+
+// -------------------------------------------------- Validation //
+export type ValidateAction =
+	'blur' |
+	'change' |
+	'click' |
+	'input' |
+	'page' |
+	'submit';
+export type ValidateFieldResult = FieldValidator<GenericObject>;
+export type ValidateResult = FormValidationResult<GenericObject, GenericObject>;
+export type FieldValidateResult = () => Promise<Partial<FieldValidator<GenericObject>>>;
 
 /* Good for:
 	* VAutocomplete
@@ -214,9 +212,7 @@ export interface Props extends VStepperWindowItemProps {
 
 export interface PluginOptions extends Partial<Omit<Props, 'pages' | 'validationSchema'>> { }
 
-declare global {
-	export interface Settings extends PluginOptions { }
-}
+export interface Settings extends PluginOptions { }
 
 type FieldTypes =
 	'autocomplete' |
